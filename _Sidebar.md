@@ -1,1 +1,1 @@
-Pascal dili
+Pascal language
